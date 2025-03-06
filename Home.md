@@ -1,49 +1,5 @@
 Tài liệu API
 
-Xác thực
-
-Đăng nhập
-
-Endpoint: POST /post-login
-Mô tả: Xác thực người dùng.
-Dữ liệu gửi:
-
-{
-  "email": "user@example.com",
-  "password": "password123"
-}
-
-Phản hồi:
-
-{
-  "message": "Đăng nhập thành công",
-  "token": "your_auth_token"
-}
-
-Đăng ký
-
-Endpoint: POST /post-registration
-Mô tả: Đăng ký người dùng mới.
-Dữ liệu gửi:
-
-{
-  "name": "John Doe",
-  "email": "johndoe@example.com",
-  "password": "password123",
-  "password_confirmation": "password123"
-}
-
-Phản hồi:
-
-{
-  "message": "Đăng ký thành công"
-}
-
-Đăng xuất
-
-Endpoint: GET /logout
-Mô tả: Đăng xuất người dùng hiện tại.
-
 Sản phẩm
 
 Lấy danh sách sản phẩm
